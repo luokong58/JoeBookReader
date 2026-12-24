@@ -1,0 +1,21 @@
+{
+  "name": "joebookreader",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/copy-pdfjs.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.3"
+  },
+  "dependencies": {
+    "foliate-js": "^1.0.1",
+    "jschardet": "^4.1.0",
+    "mammoth": "^1.13.1",
+    "pdfjs-dist": "^6.5.438"
+  }
+}
